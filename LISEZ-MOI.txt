@@ -1,0 +1,4 @@
+Campus Horizon — Journée portes ouvertes 2026
+
+Ouvrir index.html dans un navigateur. Utiliser uniquement des données fictives.
+Le formulaire de démonstration envoie les champs dans l’adresse de la page (GET).

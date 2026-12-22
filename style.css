@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: auto;
+    max-width: 1060px;
+    font: 16px/1.45 Arial, sans-serif;
+    color: #152d42;
+}
+
+header, section, footer {
+    padding: 24px;
+}
+
+header strong {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #124b62;
+    margin-right: 16px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 10px;
+    top: 8px;
+    background: white;
+    padding: 10px;
+}
+
+#accueil {
+    padding: 50px 24px;
+    background: #e1f1f6;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+.bouton, button {
+    display: inline-block;
+    background: #13566a;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.bouton:hover, button:hover {
+    background: #112e45;
+}
+
+.cartes {
+    display: flex;
+    gap: 20px;
+}
+
+article {
+    flex: 1;
+    border: 1px solid #ccd8df;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+article img {
+    display: block;
+    width: 100%;
+    background: #e6f2f5;
+}
+
+article h3, article p {
+    margin: 16px;
+}
+
+#inscription {
+    background: #f4f7f9;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    margin: 5px 0 16px;
+    border: 1px solid #aebec9;
+    border-radius: 4px;
+    padding: 9px;
+    background: white;
+    font: inherit;
+}
+
+footer {
+    background: #142f43;
+    color: white;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .cartes {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin-right: 8px;
+    }
+}

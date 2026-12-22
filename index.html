@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journée portes ouvertes | Campus Horizon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header>
+    <strong>Campus Horizon</strong>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#activites">Activités</a>
+      <a href="#inscription">Inscription</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section id="accueil">
+      <p>Événement gratuit • 2026</p>
+      <h1>Journée portes ouvertes</h1>
+      <p>Rencontrez notre équipe et découvrez des activités autour du numérique.</p>
+      <a class="bouton" href="#activites">Voir les activités</a>
+    </section>
+
+    <section id="activites">
+      <h2>Nos activités</h2>
+
+      <div class="cartes">
+        <article>
+          <img src="assets/atelier-web.svg" alt="Fenêtre affichant les symboles du code HTML">
+          <h3>Atelier Web</h3>
+          <p>Découvrez les bases du HTML et du CSS avec une démonstration interactive.</p>
+        </article>
+
+        <article>
+          <img src="assets/atelier-reseau.svg" alt="Trois ordinateurs reliés en réseau">
+          <h3>Atelier Réseaux</h3>
+          <p>Explorez comment les ordinateurs communiquent sur un réseau local.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="inscription">
+      <h2>Inscription de démonstration</h2>
+      <p>Formulaire fictif : utilisez uniquement des données de test.</p>
+
+      <form method="get" action="">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required minlength="3">
+
+        <label for="courriel">Courriel</label>
+        <input type="email" id="courriel" name="courriel" required>
+
+        <label for="activite">Activité</label>
+        <select id="activite" name="activite" required>
+          <option value="">Choisir une activité</option>
+          <option value="web">Atelier Web</option>
+          <option value="reseaux">Atelier Réseaux</option>
+        </select>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>Campus Horizon • Site pédagogique fictif • 2026</footer>
+</body>
+</html>
